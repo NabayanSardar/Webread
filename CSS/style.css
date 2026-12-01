@@ -1,0 +1,122 @@
+/* universal */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* common-class-starts*/
+.container{
+    max-width: 1170px;
+    width: 100%;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+section img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+img{
+    max-width: 100%;
+}
+
+li{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    display: block;
+}
+
+.logo{
+    width: 120px;
+    display: block;
+}
+
+.Down{
+    margin-bottom: 20px;
+}
+
+.banner{
+    background: url(../Image/Hero\ Section\ 3.png) no-repeat;
+    background-size: cover;
+    height: 700px; 
+    background-position: center center;
+    background-size: 100% 100%;
+}
+
+.about,.main-card-2{
+    background-color: #F7F7F7;
+}
+.card{
+    margin: 1.5px;
+}
+
+.heading{
+    margin-bottom: 15px;
+}
+
+span{
+    color: #0E1F51;
+}
+
+/*Footer Section*/
+.footer{
+    background-color: #0E1F51;
+    color: white;
+}
+
+.List li a{
+    color: white;
+}
+
+ul li{
+    margin-bottom: 20px;
+
+}
+
+.cmn-head{
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.footer-links{
+    display: flex;
+    flex-wrap: wrap;
+    padding-left: 0%;
+}
+
+.List{
+    padding-left: 0%;
+}
+
+.cmn-footer ul li{
+    margin-bottom: 34.95px;
+
+}
+
+.footer-links li a{
+    font-size: 20px;
+    background-color: rgb(246, 244, 244);
+    border: 0px solid #333;
+    padding: 6px;
+    border-radius: 5px;
+}
+
+.footer-links li a{
+    color: rgb(206, 7, 7);
+}
+
+.footer-links li{
+    margin-right: 5px;
+}
